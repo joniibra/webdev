@@ -11446,4 +11446,19 @@ x6.sokuja.uk##.flex-shrink-0 > .w-3.h-3
 sokuja.*##.flex-shrink-0 > .w-3.h-3
 ||one.one.one.one/*.jpg$image
 blueletterbible.*###cookie-wrapper
+ecosia.org##.cta
+ecosia.org##.main-footer-visual__background-image
+cdn.cloudflare.steamstatic.com/steam/apps/*/extras/*.gif
+mediafire.com##.MFUltra-content
+mediafire.com##.MFUltra
+mediafire.com###facebookShareButtonMobile
+gamingbeast.pk##.gp-download-wrapper
+gamingbeast.pk##.gp-download-btn
+shop-id.tokopedia.com##.max-h-full
+apkmirror.com##.f-100
+ssstiktok.me##.ss-banner
+ssstiktok.me##.ads-result_top
+fitgirl-repacks.site##img[style="width: 534px"]
+tolstoycomments.com##.app-comment__giffy-block
+fitgirl-repacks.site##video[preload="auto"]
 
